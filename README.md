@@ -1,3 +1,34 @@
+# CORA AI SYSTEM
+
+![CORA AI SYSTEM｜AI 藥物資訊互動介面](.github/media/project-cover.png)
+
+**AI 藥物資訊互動介面**
+
+以自然語言、互動 Avatar 和語音介面呈現藥物資訊。
+
+[開啟線上展示](https://mixcyanx.github.io/CORA-AI-SYSTEM/) · [查看 Releases](https://github.com/Mixcyanx/CORA-AI-SYSTEM/releases) · [MakerLog 作品集](https://mixcyanx.github.io/makerlog/)
+
+## 專案重點
+
+- 以文字或語音提出問題，並播放回答。
+- 用 Avatar 呈現互動回饋，提供跨裝置版面。
+- 部署與服務配置、隱私及安全資訊可在下方原有文件查閱。
+
+## 如何開始
+
+先從線上展示體驗介面。藥物問題請以醫師或藥師的專業建議為準。
+
+## 專案入口
+
+- [`index.html`](index.html)
+- [`SECURITY.md`](SECURITY.md)
+- [`privacy.html`](privacy.html)
+- [`terms.html`](terms.html)
+
+---
+
+## 既有文件
+
 <div align="center">
 
 <img src="Icon.png" width="110">
